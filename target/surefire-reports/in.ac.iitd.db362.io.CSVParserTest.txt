@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: in.ac.iitd.db362.io.CSVParserTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.295 s <<< FAILURE! - in in.ac.iitd.db362.io.CSVParserTest
+testValidCSVParsing  Time elapsed: 0.278 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at in.ac.iitd.db362.io.CSVParserTest.testValidCSVParsing(CSVParserTest.java:69)
+
+testInvalidHeaderFormat  Time elapsed: 0.008 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at in.ac.iitd.db362.io.CSVParserTest.testInvalidHeaderFormat(CSVParserTest.java:150)
+
